@@ -1,10 +1,10 @@
 {
   "name": "opencode-detailed-checkpoint",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "OpenCode 插件：压缩对话时写详细的中文检查点，并让本地模型不再每条消息都重读整段对话",
   "type": "module",
   "exports": { ".": "./index.js" },
-  "files": ["index.js", "prompt.js", "memory-anchors.js"],
+  "files": ["index.js", "prompt.js", "recent.js", "memory-anchors.js"],
   "keywords": ["opencode", "opencode-plugin", "compaction", "checkpoint", "chinese"],
   "repository": { "type": "git", "url": "git+https://github.com/wwfwwwe/opencode-detailed-checkpoint.git" },
   "license": "MIT"
