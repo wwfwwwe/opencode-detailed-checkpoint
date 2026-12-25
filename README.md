@@ -18,10 +18,12 @@ OpenCode 插件：压缩对话时写一份详细的中文检查点，换掉自�
 {
   "plugins": [
     "opencode-mem@3.1.1",
-    "github:wwfwwwe/opencode-detailed-checkpoint#v0.1.0"
+    "github:wwfwwwe/opencode-detailed-checkpoint"
   ]
 }
 ```
+
+想固定在某一版，就在地址后面加 `#` 和提交号。
 
 用 opencode-mem 的话，这个插件**必须排在它后面**，不然看不到它加的记忆。
 
